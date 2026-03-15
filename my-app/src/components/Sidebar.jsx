@@ -17,7 +17,7 @@ const Sidebar = ({ currentRole, activeTab, setActiveTab }) => {
         { id: 'run_of_show', label: 'Run of Show', icon: <CheckCircle size={20} />, roles: ['EVENT_LEADER', 'TEAM_LEADER', 'MEMBER'] },
         { id: 'issue', label: 'Issue Tracking', icon: <AlertCircle size={20} />, roles: ['EVENT_LEADER', 'TEAM_LEADER', 'MEMBER'] },
         { id: 'orders', label: 'Vật tư & Đơn hàng', icon: <Package size={20} />, roles: ['EVENT_LEADER', 'TEAM_LEADER', 'MEMBER'] },
-        { id: 'resource', label: 'Nhân sự', icon: <Users size={20} />, roles: ['EVENT_LEADER', 'TEAM_LEADER'] },
+        { id: 'resource', label: 'Nhân sự', icon: <Users size={20} />, roles: [ 'TEAM_LEADER'] },
         { id: 'my_tasks', label: 'My Tasks', icon: <CheckCircle2 size={20} />, roles: ['MEMBER', 'TEAM_LEADER'] },
     ];
 
